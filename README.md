@@ -25,7 +25,7 @@ You might have noticed that I've been less active lately. I’m currently dealin
 </p>
 
 <p>
-<link="https://fut0r.arabdev.site" />
+<a href="https://fut0r.arabdev.site" />
   website
 </a>
 </p>
