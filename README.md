@@ -19,7 +19,7 @@ You might have noticed that I've been less active lately. I’m currently dealin
 <h2>Contact</h2>
 
 <p>
-<a href="mailto:fut0r@arabdev.site">
+<a href="mailto:fut0r@ornyx.org">
   E-mail
 </a>
 </p>
