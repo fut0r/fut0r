@@ -20,6 +20,6 @@ You might have noticed that I've been less active lately. I’m currently dealin
 
 <p>
 <a href="mailto:fut0r@ornyx.org">
-  E-mail
+  email
 </a>
 </p>
