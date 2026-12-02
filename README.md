@@ -5,9 +5,7 @@
 <h1 align="center">fut0r</h1>
 
 <p>
-I build software and explore systems.<br>
-Mostly working with C++, Python and Web applictations.<br>
-Interested in performance, structure and understanding how things really work.
+I'm a web, C++, and Python developer. I try to keep my code simple so others can understand what I've done.
 </p>
 
 <br>
